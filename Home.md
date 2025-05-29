@@ -4,23 +4,23 @@
 [v1.1.2](https://github.com/PKUHPC/CraneSched/releases/tag/V1.1.2)
 
 **Enhancements：**
-* feat: Add macro to disable newer interface of libcgroup by @RileyWen in https://github.com/PKUHPC/CraneSched/pull/432
-* Add specific reasons for failed task submission by @1daidai1 in https://github.com/PKUHPC/CraneSched/pull/375
-* Dev/partition allow accounts by @huerni in https://github.com/PKUHPC/CraneSched/pull/404
-* Dev/x11 refactor by @RileyWen in https://github.com/PKUHPC/CraneSched/pull/421
-* Dev/account multi refactor by @huerni in https://github.com/PKUHPC/CraneSched/pull/426
-* feat: Add node draining/resuming event by @1daidai1 in https://github.com/PKUHPC/CraneSched/pull/436
-* chores: Upgrade to GCC 15 / Clang 20 by @Nativu5 in https://github.com/PKUHPC/CraneSched/pull/453
-* feat: Add Vault by @huerni in https://github.com/PKUHPC/CraneSched/pull/456
-* chore: Add clang-format check. by @L-Xiafeng in https://github.com/PKUHPC/CraneSched/pull/464
-* feat: Add cbatch --open-mode option by @1daidai1 in https://github.com/PKUHPC/CraneSched/pull/460
-* Add missing unset optional value handling. by @RileyWen in https://github.com/PKUHPC/CraneSched/pull/468
+* feat: Add macro to disable newer interface of libcgroup by @RileyWen
+* Add specific reasons for failed task submission by @1daidai1
+* Dev/partition allow accounts by @huerni
+* Dev/x11 refactor by @RileyWen
+* Dev/account multi refactor by @huerni
+* feat: Add node draining/resuming event by @1daidai1
+* chores: Upgrade to GCC 15 / Clang 20 by @Nativu5
+* feat: Add Vault by @huerni
+* chore: Add clang-format check. by @L-Xiafeng
+* feat: Add cbatch --open-mode option by @1daidai1
+* Add missing unset optional value handling. by @RileyWen
 
 **Bug Fixes:**
-* Fix cacct complete task allocCPU is 0  when ctld restart by @1daidai1 in https://github.com/PKUHPC/CraneSched/pull/449
-* Fix: fix cpu qos limit. by @NamelessOIer in https://github.com/PKUHPC/CraneSched/pull/455
-* fix cacct priority val error by @1daidai1 in https://github.com/PKUHPC/CraneSched/pull/414
-* Fix: remove __ERR_CODE_COUNT by @NamelessOIer in https://github.com/PKUHPC/CraneSched/pull/437
+* Fix cacct complete task allocCPU is 0  when ctld restart by @1daidai1
+* Fix: fix cpu qos limit. by @NamelessOIer
+* fix cacct priority val error by @1daidai1
+* Fix: remove __ERR_CODE_COUNT by @NamelessOIer
 
 ### 2025-January-24
 

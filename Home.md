@@ -1,4 +1,4 @@
-## Documentation
+## DOCUMENTATIONS
 
 Please visit <https://pkuhpc.github.io/CraneSched> for latest documentation.
 

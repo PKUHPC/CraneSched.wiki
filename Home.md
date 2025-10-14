@@ -1,3 +1,7 @@
+## Documentation
+
+Please visit <https://pkuhpc.github.io/CraneSched> for latest documentation.
+
 ## ANNOUNCEMENTS
 
 ### 2025-Apr-8
